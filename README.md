@@ -1,16 +1,33 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stijlatelier Floor</title>
 
-<!--
-**StijlatelierFloor/stijlatelierfloor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+            background: #792064;
+        }
 
-Here are some ideas to get you started:
+        body {
+            display: flex;
+            justify-content: center;
+        }
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+        img {
+            display: block;
+            width: 100%;
+            max-width: 1080px;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <img src="Ladingspagina.png" alt="Stijlatelier Floor">
+</body>
+</html>
