@@ -10,7 +10,7 @@
             margin: 0;
             padding: 0;
             min-height: 100%;
-            background: #792064;
+            background-color: #792064;
         }
 
         body {
@@ -31,3 +31,4 @@
     <img src="Ladingspagina.png" alt="Stijlatelier Floor">
 </body>
 </html>
+
